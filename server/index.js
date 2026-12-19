@@ -1860,7 +1860,7 @@ const server = createServer((request, response) => {
 });
 
 const port = Number(process.env.PORT || 3001);
-const host = process.env.HOST || "127.0.0.1";
+const host = "0.0.0.0";
 server.requestTimeout = 30_000;
 server.headersTimeout = 10_000;
 server.keepAliveTimeout = 5_000;
@@ -1875,6 +1875,7 @@ function shutdown() {
     process.exit(0);
   });
 }
+
 
 process.on("SIGINT", shutdown);
 process.on("SIGTERM", shutdown);
