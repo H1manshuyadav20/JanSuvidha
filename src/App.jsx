@@ -792,7 +792,6 @@ function App() {
       translateWidget.dispatchEvent(new Event("change", { bubbles: true }));
     }
   }
-
   async function handleFeedbackSubmit(event) {
     event.preventDefault();
     setFeedbackError("");
@@ -817,7 +816,10 @@ function App() {
       <div className="utility-bar">
         <div className="utility-content">
           <span>Independent scheme information · Verify details on official portals</span>
-          <div id="google_translate_element" aria-hidden="true" />
+          <div
+  id="google_translate_element"
+  style={{ position: "absolute", left: "-9999px" }}
+/>
           <div className="utility-actions">
             <a href="#main-content">Skip to main content</a>
           </div>
