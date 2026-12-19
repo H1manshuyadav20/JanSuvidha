@@ -848,6 +848,7 @@ function App() {
             ))}
           </select>
         </label>
+        <div id="google_translate_element" style={{ display: "none" }}></div>
 
         <button
           className="hamburger"
